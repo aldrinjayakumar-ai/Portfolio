@@ -1,0 +1,220 @@
+.projects-container {
+  display: flex;
+  flex-direction: column;
+  padding: 4.5rem 10%;
+  text-align: left;
+  width: 100%;
+  box-sizing: border-box;
+
+  .projects-inner {
+    max-width: 1360px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+.projects-container .projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.project-card {
+  display: grid;
+  grid-template-columns: minmax(280px, 44%) 1fr;
+  gap: 32px;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+
+  &:hover {
+    border-color: rgba(167, 139, 250, 0.45);
+  }
+}
+
+.project-media {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.zoom {
+  border-radius: 12px;
+  transition: transform 0.25s ease;
+}
+
+.zoom:hover {
+  transform: scale(1.02);
+}
+
+.project-visual {
+  background: linear-gradient(155deg, #111827 0%, #161b22 65%, #1e1338 100%);
+  border: 1px solid rgba(167, 139, 250, 0.28);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: inset 0 0 32px rgba(80, 0, 202, 0.15);
+
+  .visual-topbar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 14px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+
+      &.red {
+        background-color: #f87171;
+      }
+      &.amber {
+        background-color: #fbbf24;
+      }
+      &.green {
+        background-color: #34d399;
+      }
+    }
+
+    .visual-caption {
+      margin-left: 8px;
+      font-family: "Courier Prime", monospace;
+      font-size: 0.78rem;
+      color: #cbd5e1;
+    }
+  }
+
+  .trend-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    padding: 8px 6px 10px;
+    box-sizing: border-box;
+  }
+}
+
+.project-body {
+  .project-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0.85rem;
+  }
+
+  .project-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: "Courier Prime", monospace;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #c4b5fd;
+    background-color: rgba(80, 0, 202, 0.25);
+    border: 1px solid rgba(167, 139, 250, 0.3);
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+
+  .project-duration {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: "Courier Prime", monospace;
+    font-size: 0.85rem;
+    color: #9ca3af;
+  }
+
+  h2 {
+    margin: 0 0 0.65rem 0;
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: #ffffff;
+  }
+
+  .project-summary {
+    color: #e5e7eb;
+    font-size: 1rem;
+    line-height: 1.65;
+    margin: 0 0 0.85rem 0;
+  }
+
+  .project-highlights {
+    margin: 0 0 1.25rem 0;
+    padding-left: 1.2rem;
+
+    li {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 5px;
+    }
+  }
+
+  .project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .project-links {
+    margin-top: 1.2rem;
+  }
+}
+
+.light-mode .projects-container {
+  .project-card {
+    background-color: #ffffff;
+    border-color: rgba(13, 17, 22, 0.1);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+
+    &:hover {
+      border-color: rgba(80, 0, 202, 0.35);
+    }
+  }
+
+  .project-body {
+    .project-badge {
+      color: #5000ca;
+      background-color: rgba(80, 0, 202, 0.08);
+      border-color: rgba(80, 0, 202, 0.2);
+    }
+
+    .project-duration {
+      color: #4b5563;
+    }
+
+    h2 {
+      color: #0d1116;
+    }
+
+    .project-summary {
+      color: #1f2937;
+    }
+
+    .project-highlights li {
+      color: #374151;
+    }
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .project-card {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 1.25rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .projects-container {
+    padding: 3.5rem 5%;
+  }
+}

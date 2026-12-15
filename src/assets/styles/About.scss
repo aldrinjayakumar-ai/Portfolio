@@ -1,0 +1,109 @@
+.about-bio-section {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+  .section-inner {
+    max-width: 1120px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .about-card {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 2rem;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
+  }
+
+  .about-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #e5e7eb;
+    margin: 0 0 1.75rem 0;
+  }
+
+  .about-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .highlight-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    .highlight-icon {
+      color: #a78bfa;
+      font-size: 1.65rem;
+      flex-shrink: 0;
+    }
+
+    div {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .highlight-label {
+      font-family: "Courier Prime", monospace;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #9ca3af;
+    }
+
+    .highlight-value {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #f3f4f6;
+      margin-top: 2px;
+    }
+  }
+}
+
+.light-mode .about-bio-section {
+  border-color: rgba(13, 17, 22, 0.08);
+
+  .about-card {
+    background-color: #ffffff;
+    border-color: rgba(13, 17, 22, 0.1);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  }
+
+  .about-text {
+    color: #1f2937;
+  }
+
+  .about-highlights {
+    border-top-color: rgba(13, 17, 22, 0.08);
+  }
+
+  .highlight-item {
+    .highlight-icon {
+      color: #5000ca;
+    }
+
+    .highlight-label {
+      color: #6b7280;
+    }
+
+    .highlight-value {
+      color: #0d1116;
+    }
+  }
+}
+
+@media screen and (max-width: 820px) {
+  .about-bio-section {
+    .about-card {
+      padding: 1.4rem;
+    }
+
+    .about-highlights {
+      grid-template-columns: 1fr;
+    }
+  }
+}

@@ -1,0 +1,90 @@
+.timeline-section {
+  --timeline-card-bg: #161b22;
+  --timeline-text: #f3f4f6;
+  --timeline-border: rgba(255, 255, 255, 0.1);
+  --timeline-arrow: #161b22;
+
+  .timeline-inner {
+    max-width: 1360px;
+    margin: 0 auto;
+  }
+
+  .vertical-timeline {
+    margin: 0 auto;
+    max-width: 1170px;
+    width: 100%;
+  }
+
+  .vertical-timeline::before {
+    background: rgba(167, 139, 250, 0.3);
+  }
+
+  .vertical-timeline-element-title {
+    margin: 0 0 4px 0;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #ffffff;
+  }
+
+  .vertical-timeline-element-subtitle {
+    margin: 0 0 12px 0;
+    font-size: 1.02rem;
+    font-weight: 600;
+    color: #a78bfa;
+  }
+
+  .vertical-timeline-element-date {
+    font-family: "Courier Prime", monospace;
+    color: #cbd5e1 !important;
+    opacity: 1 !important;
+    font-size: 0.92rem !important;
+    padding-top: 10px !important;
+  }
+
+  .timeline-list {
+    margin: 0;
+    padding-left: 1.2rem;
+
+    li {
+      color: #d1d5db;
+      font-size: 0.98rem;
+      line-height: 1.65;
+      margin-bottom: 6px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .svg-inline--fa {
+    color: #ffffff;
+  }
+}
+
+.light-mode .timeline-section {
+  --timeline-card-bg: #ffffff;
+  --timeline-text: #0d1116;
+  --timeline-border: rgba(13, 17, 22, 0.1);
+  --timeline-arrow: #ffffff;
+
+  .vertical-timeline::before {
+    background: rgba(80, 0, 202, 0.22);
+  }
+
+  .vertical-timeline-element-title {
+    color: #0d1116;
+  }
+
+  .vertical-timeline-element-subtitle {
+    color: #5000ca;
+  }
+
+  .vertical-timeline-element-date {
+    color: #4b5563 !important;
+  }
+
+  .timeline-list li {
+    color: #374151;
+  }
+}

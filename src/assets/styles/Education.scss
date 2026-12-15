@@ -1,0 +1,210 @@
+.education-section {
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+
+  .education-inner {
+    max-width: 1120px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+  }
+
+  .education-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-left: 4px solid #5000ca;
+    border-radius: 14px;
+    padding: 1.75rem;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+
+    &:hover {
+      transform: translateY(-3px);
+      border-color: rgba(167, 139, 250, 0.5);
+    }
+  }
+
+  .edu-icon-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background-color: rgba(80, 0, 202, 0.25);
+    border: 1px solid rgba(167, 139, 250, 0.35);
+    color: #c4b5fd;
+    font-size: 1.45rem;
+    flex-shrink: 0;
+  }
+
+  .edu-details {
+    flex: 1;
+  }
+
+  .edu-top-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+
+    h2 {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+  }
+
+  .edu-duration {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: "Courier Prime", monospace;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: #c4b5fd;
+    background-color: rgba(80, 0, 202, 0.22);
+    padding: 4px 12px;
+    border-radius: 999px;
+  }
+
+  .edu-institution {
+    margin: 0 0 8px 0;
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: #e5e7eb;
+  }
+
+  .edu-location {
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.94rem;
+    color: #9ca3af;
+
+    svg {
+      font-size: 1.05rem;
+      color: #a78bfa;
+    }
+  }
+
+  .activities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .activity-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 1.5rem;
+    transition: transform 0.22s ease, border-color 0.22s ease;
+
+    &:hover {
+      transform: translateY(-4px);
+      border-color: rgba(167, 139, 250, 0.45);
+    }
+  }
+
+  .activity-icon-wrap {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(80, 0, 202, 0.22);
+    border: 1px solid rgba(167, 139, 250, 0.3);
+    color: #c4b5fd;
+    flex-shrink: 0;
+  }
+
+  .activity-content {
+    h3 {
+      margin: 0 0 4px 0;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    p {
+      margin: 0;
+      font-size: 0.95rem;
+      line-height: 1.55;
+      color: #cbd5e1;
+    }
+  }
+}
+
+.light-mode .education-section {
+  border-top-color: rgba(13, 17, 22, 0.08);
+
+  .education-card,
+  .activity-card {
+    background-color: #ffffff;
+    border-color: rgba(13, 17, 22, 0.1);
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+  }
+
+  .education-card {
+    border-left: 4px solid #5000ca;
+  }
+
+  .edu-icon-badge,
+  .activity-icon-wrap {
+    background-color: rgba(80, 0, 202, 0.09);
+    border-color: rgba(80, 0, 202, 0.22);
+    color: #5000ca;
+  }
+
+  .edu-top-row h2,
+  .activity-content h3 {
+    color: #0d1116;
+  }
+
+  .edu-duration {
+    color: #5000ca;
+    background-color: rgba(80, 0, 202, 0.08);
+  }
+
+  .edu-institution {
+    color: #1f2937;
+  }
+
+  .edu-location {
+    color: #4b5563;
+
+    svg {
+      color: #5000ca;
+    }
+  }
+
+  .activity-content p {
+    color: #4b5563;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .education-section {
+    .education-card {
+      flex-direction: column;
+      padding: 1.35rem;
+    }
+
+    .activities-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+}
